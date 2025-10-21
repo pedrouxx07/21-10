@@ -1,0 +1,20 @@
+Primeira questão
+
+| Nome Completo          | Telefone        |
+| ---------------------- | --------------- |
+| Ana Beatriz Silva      | (11) 91234-5678 |
+| Carlos Eduardo Rocha   | (21) 99876-5432 |
+| Juliana Martins Costa  | (31) 98765-4321 |
+| Rafael Souza Andrade   | (41) 99654-3210 |
+| Fernanda Lima Oliveira | (51) 99543-2109 |
+| Bruno Henrique Torres  | (61) 99432-1098 |
+| Mariana Alves Ferreira | (71) 99321-0987 |
+| Pedro Lucas Menezes    | (81) 99210-9876 |
+| Camila Duarte Ramos    | (91) 99109-8765 |
+| Tiago Moreira Santos   | (85) 99098-7654 |
+
+Segunda questão
+
+Salario:937.5
+soma do desconto:103.125
+valor total com desconto:834.375
